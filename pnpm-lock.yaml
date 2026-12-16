@@ -41,10 +41,6 @@ overrides:
 importers:
 
   .:
-    dependencies:
-      semver:
-        specifier: 7.8.6
-        version: 7.8.6
     devDependencies:
       '@1inch/eslint-config':
         specifier: ^1.4.2
