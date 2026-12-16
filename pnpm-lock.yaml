@@ -11,14 +11,12 @@ overrides:
   picomatch: 2.3.2
   flatted: 3.4.2
   ws: 8.23.0
-  cross-spawn: 7.1.1
   yaml: 1.10.3
   ajv: 6.14.0
   diff: 4.0.4
   '@babel/core': 7.29.6
   js-yaml: 4.3.2
   browserslist: 4.28.9
-  semver: 7.8.6
   lodash@>=4.0.0 <=4.17.23: '>=4.18.1 <5.0.0'
   cross-spawn@>=7.0.0 <7.1.1: '>=7.1.1 <8.0.0'
   fast-uri@>=3.0.0 <3.1.9: '>=3.1.9 <4.0.0'
@@ -38,11 +36,15 @@ overrides:
   '@babel/core@<=7.29.0': '>=7.29.6 <8.0.0'
   webpack@>=5.49.0 <5.104.1: 5.104.1
   diff@>=4.0.0 <4.0.4: '>=4.0.4 <5.0.0'
-  browserslist@<=4.28.6: '>=4.28.9'
+  browserslist@<=4.28.6: 4.28.9
 
 importers:
 
   .:
+    dependencies:
+      semver:
+        specifier: 7.8.6
+        version: 7.8.6
     devDependencies:
       '@1inch/eslint-config':
         specifier: ^1.4.2
@@ -563,28 +565,24 @@ packages:
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [linux]
-    libc: [glibc]
 
   '@swc/core-linux-arm64-musl@1.11.20':
     resolution: {integrity: sha512-fbSWOQ5ZZ7sWodoC6GnzV9RhbImdxoH8b14K1tnHCWJXolzTH40/4JKf/koJ3r24nm1PtsqX9OUxRsOXYAy5dg==}
     engines: {node: '>=10'}
     cpu: [arm64]
     os: [linux]
-    libc: [musl]
 
   '@swc/core-linux-x64-gnu@1.11.20':
     resolution: {integrity: sha512-OFU53idbY8KA1RkNzZBi0FpoRPSn/anv4N7ZzGZGk664UoFwMbSL+XHGocJzhV9G/VNGH7bMBmgoVWk72nn5hw==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [linux]
-    libc: [glibc]
 
   '@swc/core-linux-x64-musl@1.11.20':
     resolution: {integrity: sha512-GZbqXEc09nIarkGMXc2P4Hf2ONb1vre22X7Se9CCeU/QtWYRU/H1a2TFnYgBKzNVOH65Dd/XYXcuy+tM1aw1iw==}
     engines: {node: '>=10'}
     cpu: [x64]
     os: [linux]
-    libc: [musl]
 
   '@swc/core-win32-arm64-msvc@1.11.20':
     resolution: {integrity: sha512-i0H2MeK8krEd/YeiGz0GHtNL9wSGfAPXiouh8aRNV/u+w4vPaaRqnXwv/yzAW+D2vPpKJBhOwmNFFzdgTJ5mWw==}
@@ -993,8 +991,8 @@ packages:
     resolution: {integrity: sha512-yQbXgO/OSZVD2IsiLlro+7Hf6Q18EJrKSEsdoMzKePKXct3gvD8oLcOQdIzGupr5Fj+EDe8gO/lxc1BzfMpxvA==}
     engines: {node: '>=8'}
 
-  browserslist@4.29.6:
-    resolution: {integrity: sha512-CmVVIQ3RVc5HxYEc9X84GvxK/C8C1wH8TlKAiO7uTxF8PDwt7r8t9Qk3J9NkMOVzX5O/HbLv3yzxZg9HPrnI9w==}
+  browserslist@4.28.9:
+    resolution: {integrity: sha512-EWazOblFYUvlGZcfGhPUPmYh3nikUxBVb+y9MJun5f3hBi812X+8MSQTujLBtgK3cf51fJWbWfOjyeO954d+Eg==}
     engines: {node: ^6 || ^7 || ^8 || ^9 || ^10 || ^11 || ^12 || >=13.7}
     hasBin: true
 
@@ -2764,7 +2762,7 @@ packages:
     resolution: {integrity: sha512-WPJuOnjI9FWDct4fB+ej4Mz8opLaw5CDcZ2t44tFZ0vIQVYWzBhWR3mkixuUj/A7+vY4V9+ApOZ2YYLwdgq46w==}
     hasBin: true
     peerDependencies:
-      browserslist: '>=4.28.9'
+      browserslist: 4.28.9
 
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
@@ -2993,7 +2991,7 @@ snapshots:
     dependencies:
       '@babel/compat-data': 7.29.7
       '@babel/helper-validator-option': 7.29.7
-      browserslist: 4.29.6
+      browserslist: 4.28.9
       lru-cache: 5.1.1
       semver: 6.3.2
 
@@ -4100,13 +4098,13 @@ snapshots:
     dependencies:
       fill-range: 7.1.1
 
-  browserslist@4.29.6:
+  browserslist@4.28.9:
     dependencies:
       baseline-browser-mapping: 2.11.44
       caniuse-lite: 1.0.30001834
       electron-to-chromium: 1.5.508
       node-releases: 2.0.69
-      update-browserslist-db: 1.4.0(browserslist@4.29.6)
+      update-browserslist-db: 1.4.0(browserslist@4.28.9)
 
   bser@2.1.1:
     dependencies:
@@ -6156,9 +6154,9 @@ snapshots:
 
   undici-types@6.21.0: {}
 
-  update-browserslist-db@1.4.0(browserslist@4.29.6):
+  update-browserslist-db@1.4.0(browserslist@4.28.9):
     dependencies:
-      browserslist: 4.29.6
+      browserslist: 4.28.9
       escalade: 3.2.0
       picocolors: 1.1.1
 
@@ -6199,7 +6197,7 @@ snapshots:
       '@webassemblyjs/wasm-parser': 1.14.1
       acorn: 8.18.0
       acorn-import-phases: 1.0.4(acorn@8.18.0)
-      browserslist: 4.29.6
+      browserslist: 4.28.9
       chrome-trace-event: 1.0.4
       enhanced-resolve: 5.18.1
       es-module-lexer: 2.3.2
